@@ -1,0 +1,173 @@
+{
+  "_version": "1.76.0",
+  "sap.app": {
+    "id": "odataapp",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.18.6",
+      "toolsId": "59f4770a-6a2c-4f59-be71-4e927721ac6a"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/V2/northwind/Northwind.svc/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "localUri": "localService/mainService/metadata.xml",
+          "odataVersion": "2.0"
+        }
+      },
+        "TripPinService": {
+    "uri": "/V4/trippin/",
+    "type": "OData",
+    "settings": {
+      "odataVersion": "4.0"
+    }
+  },
+  "Employees":
+  {
+    "uri": "model/Employees.json",
+    "type": "JSON"
+  }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.140.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "odataapp.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {}
+      },
+      "TripPinModel": {
+        "dataSource": "TripPinService",
+        "preload": true
+      },
+      "employeeModel":
+      {
+        "dataSource": "Employees"
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "odataapp.view",
+        "async": true
+  
+      },
+      "routes": [
+        {
+          "name": "RouteView1",
+          "pattern": ":?query:",
+          "target": [
+            "TargetView1"
+          ]
+        },
+        {
+          "name": "odataDisplay",
+          "pattern": "northwind",
+          "target": [
+            "TargetViewodataDisplay"
+          ]
+        },
+        {
+          "name":"TripPinDisplay",
+          "pattern": "tripPin",
+          "target":[
+            "TargetViewodataTripPinDataDisplay"
+          ]
+        },
+        {
+          "name":"home",
+          "pattern": "home",
+          "target":[
+            "Targethome"
+          ]
+        }
+      ],
+      "targets": {
+        "TargetView1": {
+          "id": "View1",
+          "name": "View1"
+        },
+        "TargetViewodataDisplay":{
+          "id":"odata_Display",
+          "name":"odata_Display"
+        },
+        "TargetViewodataTripPinDataDisplay":
+        {
+          "id":"odata_TripPinData_Display",
+          "name":"odata_TripPinData_Display"
+        },
+        "Targethome":{
+          "id":"home",
+          "name":"home",
+          "transition":"slide"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "odataapp.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  },
+  "sap.cloud": {
+    "public": true,
+    "service": "odataapp"
+  }
+}

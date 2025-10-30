@@ -1,0 +1,19 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Praveen",
+      "domain": "SAP"
+    },
+    {
+      "id": 2,
+      "name": "aaaaa",
+      "domain": "Machine Learning"
+    },
+    {
+      "id": 3,
+      "name": "bbbbb",
+      "domain": "Java"
+    }
+  ]
+}

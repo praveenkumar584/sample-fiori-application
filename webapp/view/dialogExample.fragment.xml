@@ -1,0 +1,22 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+    <Dialog id="_IDGenDialog" title="Form">
+        <content>
+            <VBox id="_IDGenVBox9" >
+                <HBox id="_IDGenHBox" >
+                <Text id="_IDGenText5" text="Name:"></Text>
+                <Input id="_IDGenInput" placeholder="enter the Name" type="Text" ></Input>
+                </HBox>
+                <HBox id="_IDGenHBox1">
+                <Text id="_IDGenText6" text="Domain:"></Text>
+                <Input id="_IDGenInput1" placeholder="Enter the Domain" type="Text"></Input>
+                </HBox>
+            </VBox>
+        </content>
+        <beginButton>
+            <Button id="_IDGenButton9" type="Accept" text="save" press=".onSave"/>
+        </beginButton>
+        <endButton>
+            <Button id="_IDGenButton10" type="Reject" text="Cancel" press=".onCancel"/>
+        </endButton>
+    </Dialog>
+</core:FragmentDefinition>

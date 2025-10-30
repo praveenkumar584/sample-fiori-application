@@ -1,0 +1,11 @@
+<mvc:View controllerName="odataapp.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="page1" title="{i18n>title}">
+        <List id="_IDGenList" headerText="Products List" items="{/Products}">
+            <StandardListItem id="_IDGenStandardListItem" title="{ProductName}" 
+                description="{QuantityPerUnit}" info="{UnitPrice}" infoState="Success"/>   
+        </List>
+    </Page>
+</mvc:View>

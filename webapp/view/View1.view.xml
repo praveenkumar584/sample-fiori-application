@@ -1,0 +1,34 @@
+<mvc:View controllerName="odataapp.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:tnt="sap.tnt">
+    <Page id="page" title="{i18n>title}">
+
+    <tnt:ToolHeader id="_IDGenToolHeader" class="toolHeader" >
+    <Button id="_IDGenButton" icon="sap-icon://menu" type="Transparent" text="Menu"></Button>
+    <ToolbarSpacer id="_IDGenToolbarSpacer" ></ToolbarSpacer>
+    <Text id="_IDGenText" text="HomePage" class="headerText"></Text>
+    <ToolbarSpacer id="_IDGenToolbarSpacer1" ></ToolbarSpacer>
+    <Button id="_IDGenButton1" icon="sap-icon://home" text="home" type="Transparent"></Button>
+    </tnt:ToolHeader>
+    <content>
+        <Button id="_IDGenButton2"  tooltip="Go to Next" text="view_Products" press=".view_products"></Button>
+    </content>
+    <Button id="_IDGenButton3" tooltip="Go to TripPin Data" text="View_persons" press=".View_data"></Button>
+
+    <footer>
+    <Bar id="_IDGenBar" class="footerBar">
+    <contentLeft>
+    <Text id="_IDGenText1" text="Copyright@abc" class="footerTextLeft"></Text>
+    </contentLeft>
+    <contentMiddle>
+    <Text id="_IDGenText3" text="This is oData application"></Text>
+    </contentMiddle>
+    <contentRight>
+    <Text id="_IDGenText2" text="Follow us on" class="footerTextRight"></Text>
+    </contentRight>
+    </Bar>
+    </footer>
+
+    </Page>
+</mvc:View>

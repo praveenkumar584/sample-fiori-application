@@ -1,0 +1,10 @@
+<mvc:View controllerName="odataapp.controller.home"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page3" title="{i18n>title}" >
+        <Text id="_IDGenText4" text="This is the SecondPage"></Text>
+        <VBox id="_IDGenVBox" >
+        <Button id="_IDGenButton4" type="Accept" text="Back" press=".oBackPage"></Button>
+        </VBox>
+    </Page>
+</mvc:View>
